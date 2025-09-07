@@ -1,2 +1,2 @@
-# GoldShop
-GoldShop and Investing
+# Store
+
